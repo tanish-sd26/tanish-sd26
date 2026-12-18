@@ -8,7 +8,7 @@
 <img align="right" alt="coding" width="250" src="https://github.com/tanish-sd26/tanish-sd26/blob/main/developer.gif">
 
 💻 Full Stack Developer | MERN Stack Developer <br>
-🎯 I work primarily with **React, Next.js, Node.js, Express, MongoDB, and Firebase**, with experience in authentication, REST APIs, dashboards, and deployment. <br>
+🎯 I work primarily with **React, Next.js, Node.js, Express, MongoDB, and Firebase**, with <br> experience in authentication, REST APIs, dashboards, and deployment. <br>
 🚀 Exploring AI integrations & scalable backend systems <br>
 📌 Open to Job opportunities & internships
 <br>
@@ -20,14 +20,14 @@
 
 
 ## 💻 Projects
+- **Smart Progress Tracker**   <br>
+  📊 Track goals, tasks, and daily progress efficiently    <br>
+   A productivity-focused web application that allows users to track goals, manage daily tasks, and analyze their progress using interactive charts and dashboards.
+
 - **SOS Emergency Safety App** <br>
   🚨 Real-time alert system with location sharing   <br>
   A web-based emergency alert system that allows users to send SOS alerts and share live location with emergency contacts.
 
-- **Smart Progress Tracker**   <br>
-  📊 Track goals, tasks, and daily progress efficiently    <br>
-   A productivity-focused web application that allows users to track goals, manage daily tasks, and analyze their progress using interactive charts and dashboards.
-  
 ## 📫 Connect With Me
 <a href="https://www.linkedin.com/in/tanisha-maurya-93069b2b6/" target="_blank">
   <img src="https://skillicons.dev/icons?i=linkedin" height="30" />
