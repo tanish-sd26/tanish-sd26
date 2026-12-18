@@ -1,43 +1,119 @@
-<h1 align="center">Hi, I'm Tanisha Maurya 👋</h1> <br>
+
+<h1 align="center">Tanisha Maurya</h1>
+
+<h3 align="center">
+  Frontend-Focused Full Stack Developer
+</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=20&duration=4030&pause=1510&color=36BCF7&width=500&lines=Full+Stack+Developer+|+MERN+Stack+Developer;JavaScript+%7C+Express.js+%7C+React+%7C+Node.js;Building+Practical+Web+Applications" />
+  JavaScript · TypeScript · React · Next.js · Node.js
 </p>
 
-## 🚀 About Me
-<img align="right" alt="coding" width="250" src="https://github.com/tanish-sd26/tanish-sd26/blob/main/developer.gif">
-
-💻 Full Stack Developer | MERN Stack Developer <br>
-🎯 I work primarily with **React, Next.js, Node.js, Express, MongoDB, and Firebase**, with <br> experience in authentication, REST APIs, dashboards, and deployment. <br>
-🚀 Exploring AI integrations & scalable backend systems <br>
-📌 Open to Job opportunities & internships
-<br>
- <br>
-## 🛠️ Tech Stack
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,react,nodejs,ts,express,python,cpp,mysql,firebase,mongodb,html,css,tailwind,git,github" />
+  Building practical web applications with clean interfaces,
+  maintainable code, and scalable backend integrations.
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/tanisha-maurya-93069b2b6/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:mauryatanisha824@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://leetcode.com/u/taru18/">
+    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"/>
+  </a>
+</p>
 
-## 💻 Projects
-- **Smart Progress Tracker**   <br>
-  📊 Track goals, tasks, and daily progress efficiently    <br>
-   A productivity-focused web application that allows users to track goals, manage daily tasks, and analyze their progress using interactive charts and dashboards.
+---
 
-- **SOS Emergency Safety App** <br>
-  🚨 Real-time alert system with location sharing   <br>
-  A web-based emergency alert system that allows users to send SOS alerts and share live location with emergency contacts.
+## 👩🏻‍💻 About Me
 
-## 📫 Connect With Me
-<a href="https://www.linkedin.com/in/tanisha-maurya-93069b2b6/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=linkedin" height="30" />
-</a>
-<a href="mailto:mauryatanisha824@gmail.com">
-  <img src="https://skillicons.dev/icons?i=gmail" height="30" />
-</a>
-<a href="https://leetcode.com/u/taru18/" target="_blank">
-  <img src="https://cdn.simpleicons.org/leetcode" height="30" alt="LeetCode" />
-</a>
-<a href="https://www.hackerrank.com/profile/tanishamauryaa19" target="_blank">
- <img src="https://cdn.simpleicons.org/hackerrank" height="30" alt="HackerRank" />
-</a>
+I'm a developer interested in building reliable, user-focused web applications and solving practical engineering problems.
+
+My development interests span frontend engineering, full-stack application development, backend systems, database integration, and AI-powered applications.
+
+- Developing applications using React, Next.js, and TypeScript.
+- Building backend services and REST APIs with Node.js and Express.
+- Working with SQL and NoSQL databases.
+- Exploring Generative AI and practical AI integrations.
+- Continuously improving problem-solving and software engineering fundamentals.
+
+---
+
+## 🛠️ Technical Skills
+
+**💻 Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,python,cpp,html,css" alt="Programming Languages"/>
+</p>
+
+**Frontend Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite" alt="Frontend Technologies"/>
+</p>
+
+**Backend & Databases**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase" alt="Backend and Databases"/>
+</p>
+
+**Tools & Platforms**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,figma,aws,vercel" alt="Development Tools"/>
+</p>
+
+**Core Concepts**
+
+REST APIs · Authentication · JWT · CRUD Operations ·
+Database Design · OOP · DBMS · Data Structures & Algorithms ·
+Debugging · Software Development Lifecycle
+
+---
+
+## 🚀 Featured Projects
+
+### Smart Progress Tracker
+
+A productivity-focused web application designed to help users organize goals, manage daily tasks, and monitor progress.
+
+- Goal and task management.
+- Daily progress tracking.
+- Interactive dashboards and progress visualization.
+
+### SOS Emergency Safety App
+
+A web-based emergency assistance application designed to facilitate SOS alerts and location sharing with trusted contacts.
+
+- Emergency alert functionality.
+- Location sharing with emergency contacts.
+- User-focused emergency assistance workflow.
+
+---
+
+## 🔭 Current Focus
+
+- Exploring emerging technologies and new possibilities in software engineering.
+- Engineering real-world full-stack applications, exploring emerging technologies, and continuously experimenting with innovative approaches to software development.
+- Improving frontend architecture and TypeScript development.
+- Strengthening backend engineering and database design.
+- Exploring Generative AI and AI-powered applications.
+- Practicing Data Structures & Algorithms.
+
+---
+
+## Let's Connect
+
+I'm interested in connecting with developers, engineers, and people building meaningful technology.
+
+<p>
+  <a href="https://www.linkedin.com/in/tanisha-maurya-93069b2b6/">LinkedIn</a> ·
+  <a href="https://leetcode.com/u/taru18/">LeetCode</a> ·
+  <a href="https://www.hackerrank.com/profile/tanishamauryaa19">HackerRank</a> ·
+  <a href="mailto:mauryatanisha824@gmail.com">Email</a>
+</p>
